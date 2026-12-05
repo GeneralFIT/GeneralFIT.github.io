@@ -10,7 +10,7 @@ hero: true
       <div>
         <h1>Orientierung für deinen ersten Newsletter.</h1>
         <p>Pflichten, Werkzeuge und Schritte für Selbstständige in Deutschland, Österreich und der Schweiz. Mit Quellen, ohne Versprechen.</p>
-        {% assign erster = site.posts | first %}{% if erster %}<a class="btn" href="{{ erster.url | relative_url }}">Mit dem Datenschutz anfangen</a>{% endif %}
+        {% assign erster = site.posts | last %}{% if erster %}<a class="btn" href="{{ erster.url | relative_url }}">Mit dem Datenschutz anfangen</a>{% endif %}
       </div>
       <svg class="rose" viewBox="0 0 200 200" aria-hidden="true">
         <circle cx="100" cy="100" r="92" fill="none" stroke="#CFDCE3" stroke-width="1.5"/>
