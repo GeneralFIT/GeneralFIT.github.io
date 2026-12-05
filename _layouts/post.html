@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="spalte artikel">
+  <p class="meta">{{ page.kategorie | default: 'Ratgeber' }}, {{ page.date | date: '%d.%m.%Y' }}</p>
+  <h1>{{ page.title }}</h1>
+  {{ content }}
+</article>

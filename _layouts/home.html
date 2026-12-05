@@ -1,0 +1,33 @@
+---
+layout: default
+hero: true
+---
+<div class="top">
+  {% include topo.html %}
+  <div class="wrap">
+    {% include kopf.html %}
+    <section class="hero">
+      <div>
+        <h1>Orientierung für deinen ersten Newsletter.</h1>
+        <p>Pflichten, Werkzeuge und Schritte für Selbstständige in Deutschland, Österreich und der Schweiz. Mit Quellen, ohne Versprechen.</p>
+        {% assign erster = site.posts | first %}{% if erster %}<a class="btn" href="{{ erster.url | relative_url }}">Mit dem Datenschutz anfangen</a>{% endif %}
+      </div>
+      <svg class="rose" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="#CFDCE3" stroke-width="1.5"/>
+        <circle cx="100" cy="100" r="74" fill="none" stroke="#CFDCE3" stroke-width="1" stroke-dasharray="2 6"/>
+        <g stroke="#CFDCE3" stroke-width="1.5"><line x1="100" y1="2" x2="100" y2="22"/><line x1="100" y1="178" x2="100" y2="198"/><line x1="2" y1="100" x2="22" y2="100"/><line x1="178" y1="100" x2="198" y2="100"/></g>
+        <polygon points="100,30 112,100 88,100" fill="#F28C28"/><polygon points="100,170 112,100 88,100" fill="#fff"/>
+        <circle cx="100" cy="100" r="6" fill="#0F2F45" stroke="#fff" stroke-width="2"/>
+      </svg>
+    </section>
+  </div>
+</div>
+<main id="inhalt"><div class="spalte">
+  <div class="intro">{{ content }}</div>
+  <h2 id="artikel" class="liste-titel">Artikel</h2>
+  <div class="list">
+    {% for post in site.posts %}
+    <a class="item" href="{{ post.url | relative_url }}"><span class="koord">{{ post.kategorie | default: 'Ratgeber' }}<br>{{ post.date | date: '%d.%m.%Y' }}</span><div><h3>{{ post.title }}</h3><p>{{ post.description }}</p></div></a>
+    {% endfor %}
+  </div>
+</div></main>

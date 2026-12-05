@@ -1,0 +1,76 @@
+---
+---
+/* Design B Kartenraum. Nur Systemschriften, keine fremden Server. */
+:root{
+  --nacht:#0F2F45; --blau:#143D59; --orange:#F28C28; --kupfer:#B8620F;
+  --karte:#EEF3F1; --tinte:#1D2B33; --grau:#56646C; --linie:#C9D6D2;
+  --serif: Charter, "Bitstream Charter", Cambria, Georgia, serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinte);font:18px/1.75 var(--serif)}
+a{color:var(--blau)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+img{max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.spalte{max-width:720px;margin:0 auto;padding:0 24px}
+
+/* Kopf */
+.top{position:relative;background:var(--nacht);color:#fff;overflow:hidden}
+.top .topo{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.top-klein{padding-bottom:8px}
+.kopf{position:relative;display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:16px;flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none;font:600 21px var(--serif)}
+.kopf nav a{color:#CFDCE3;font:15px var(--sans);text-decoration:none;margin-left:24px}
+.kopf nav a:hover{color:#fff}
+.hero{position:relative;display:grid;grid-template-columns:1fr 260px;gap:48px;align-items:center;padding:48px 0 88px}
+.hero h1{font:400 54px/1.1 var(--serif);margin:0 0 22px;max-width:16ch}
+.hero p{font:19px/1.6 var(--sans);color:#CFDCE3;max-width:40ch;margin:0 0 28px}
+.rose{width:260px;height:260px}
+
+/* Knopf */
+.btn{display:inline-block;background:var(--orange);color:var(--nacht);font:600 17px/1.2 var(--sans);padding:14px 24px;border-radius:3px;text-decoration:none}
+.btn:hover{background:#FF9F45}
+
+/* Startseite */
+.intro{margin:56px 0 32px;font-size:20px;color:var(--grau)}
+.intro p{margin:0 0 16px}
+.liste-titel{font:400 30px var(--serif);color:var(--blau);margin:0 0 8px}
+.list{border-top:1px solid var(--linie);margin-bottom:72px}
+.item{display:grid;grid-template-columns:110px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--linie);text-decoration:none;color:inherit}
+.item .koord{font:13px/1.5 var(--sans);color:var(--kupfer)}
+.item h3{font:400 27px/1.25 var(--serif);margin:0 0 6px;color:var(--blau)}
+.item p{margin:0;font:16px/1.5 var(--sans);color:var(--grau)}
+.item:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+
+/* Artikel und Seiten */
+.artikel{padding-top:48px;padding-bottom:72px}
+.artikel .meta{font:14px var(--sans);color:var(--kupfer);margin:0 0 8px}
+.artikel h1{font:400 44px/1.15 var(--serif);color:var(--nacht);margin:0 0 32px}
+.artikel h2{font:400 30px/1.25 var(--serif);color:var(--blau);margin:48px 0 12px}
+.artikel h3{font:600 20px/1.35 var(--sans);color:var(--tinte);margin:32px 0 8px}
+.artikel p,.artikel li{max-width:68ch}
+.artikel ul,.artikel ol{padding-left:1.3em}
+.artikel li{margin-bottom:6px}
+.artikel strong{color:var(--nacht)}
+
+/* Empfehlungskasten */
+.box{margin:40px 0;background:var(--karte);padding:32px;border-radius:4px;border-left:6px solid var(--orange)}
+.box .box-titel{font:400 26px/1.3 var(--serif);margin:0 0 8px;color:var(--nacht)}
+.box p{font:17px/1.6 var(--sans);margin:0 0 18px}
+.ad{display:block;font:13px var(--sans);color:var(--grau);margin-top:10px}
+
+/* Fuss */
+footer{background:var(--nacht);color:#9FB4C0;font:14px/1.6 var(--sans);padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:#fff}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding:32px 0 64px}
+  .rose{display:none}
+  .hero h1{font-size:38px}
+  .artikel h1{font-size:34px}
+  .item{grid-template-columns:1fr;gap:6px}
+  .kopf nav a{margin:0 18px 0 0}
+}

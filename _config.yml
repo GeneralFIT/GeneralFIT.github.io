@@ -1,0 +1,21 @@
+title: Newsletter-Kompass
+description: >-
+  Newsletter für Selbstständige: DSGVO-konform starten, E-Mail-Tools ehrlich
+  verglichen, Schritt für Schritt erklärt. Enthält Affiliate-Links (Werbung).
+email: general.fit@outlook.com
+url: "https://generalfit.github.io"
+baseurl: ""
+lang: de
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+header_pages:
+  - impressum.md
+  - datenschutz.md
+minima:
+  date_format: "%d.%m.%Y"
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

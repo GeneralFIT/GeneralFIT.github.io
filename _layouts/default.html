@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'de' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+{% feed_meta %}
+</head>
+<body class="{{ layout.bodyclass | default: page.bodyclass }}">
+{% if layout.hero %}{{ content }}{% else %}
+<div class="top top-klein">
+  {% include topo.html %}
+  <div class="wrap">{% include kopf.html %}</div>
+</div>
+<main id="inhalt">{{ content }}</main>
+{% endif %}
+<footer><div class="wrap"><a href="{{ '/impressum/' | relative_url }}">Impressum</a><a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a><span>Diese Seite enthält Affiliate-Links. Sie sind als Anzeige gekennzeichnet.</span></div></footer>
+</body>
+</html>
